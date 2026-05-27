@@ -2,6 +2,8 @@
 
 **Brownfield .NET + SQL Server → DynamoDB + Live Cutover Reference**
 
+[![GitHub](https://img.shields.io/badge/GitHub-zander--zilla%2Fclaude--modernization--kit-blue?logo=github)](https://github.com/zander-zilla/claude-modernization-kit)
+
 A reusable set of artifacts designed to let you hand a fresh Claude Code (Anthropic) session everything it needs to execute a production-grade, low-risk brownfield modernization project — the same pattern we used to modernize AdventureWorks.
 
 ---
