@@ -1,0 +1,27 @@
+# Claude Modernization Kit - .gitignore
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# Temporary / working files
+*.tmp
+*.bak
+.DS_Store
+notes/
+scratch/
+wip/
+
+# Filled / private versions (recommended to gitignore if they contain sensitive info)
+# Uncomment these if you want to keep filled versions out of the public kit
+# project-charter-filled.md
+# phase-*-brief.md
+# *-handoff.md
+
+# Keep the templates, but you can choose to commit your filled versions separately
